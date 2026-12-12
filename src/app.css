@@ -1,0 +1,40 @@
+main {
+  max-width: 760px;
+  margin: auto;
+  padding: 16px;
+  overflow-wrap: anywhere;
+
+  form { max-width: 420px; margin: auto; }
+
+  .description { white-space: pre-wrap; }
+
+  .progress {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+
+    .shuffle { display: flex; align-items: center; gap: 8px; }
+  }
+
+  .readout {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background: var(--f7-page-bg-color);
+    padding-block: 12px;
+  }
+
+  .day-grid {
+    display: block;
+    width: 100%;
+    height: auto;
+
+    .today { animation: flash 1s infinite alternate; }
+  }
+}
+
+@keyframes flash {
+  to { opacity: .3; }
+}
